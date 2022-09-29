@@ -20,3 +20,18 @@ Analysis Backup: C:\Program Files\Microsoft SQL Server\MSAS15.MSSQLSERVER\OLAP\B
 Asennuksen initiaalisaatiotiedosto: C:\Program Files\Microsoft SQL Server\150\Setup Bootstrap\Log\20220922_112529\ConfigurationFile.ini
 ```
 Täydellinen konfiguraatio löytyy [tästä](https://github.com/janlevea/Kyberturva2/blob/main/docs/SQLServerConfiguration.ini).
+
+## SQL Server -palvelutilit
+Tietokantapalvelimen keskitettyä hallintaa varten luotiin seuraavat tunnukset:
+
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| DBAgent | User | Hallinta-agentti |
+| DBAnalysis | User | SQL Server Analysis Service |
+| DBIntegration | User | SQL Integration Services (SIS) |
+| DBServer | User | SQL Server Database engine |
+
+
+## Palomuuri
+Tietokantapalvelimen paikalliseen palomuuriin on tehty sääntö `SQL Server`, joka sallii sisääntulevan liikenteen TCP-porttiin `1433`.
