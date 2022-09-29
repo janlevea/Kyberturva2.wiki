@@ -34,6 +34,8 @@ Tietokantapalvelimen keskitettyä hallintaa varten luotiin seuraavat tunnukset:
 
 Kaikkien palvelutunnusten salasana on: `Q2werty`.
 
+Palvelutunnukset voidaan luoda käyttämällä [tätä tiedostoa](https://github.com/janlevea/Kyberturva2/blob/main/docs/Palvelutilit.txt).
+
 ## Palomuuri
 Tietokantapalvelimen paikalliseen palomuuriin on tehty sääntö `SQL Server`, joka sallii sisääntulevan liikenteen TCP-porttiin `1433`.
 
@@ -42,3 +44,20 @@ Tietokantapalvelimen paikalliseen palomuuriin on tehty sääntö `SQL Server`, j
 | SQL Server | | Domain | Yes |	Allow | No | Any | Any | Any | TCP | 1433 | Any | Any | Any | Any | Any | Any | 	
 
 Palomuurisäännön asetukset löytyvät [tästä](https://github.com/janlevea/Kyberturva2/blob/main/docs/FirewallRuleSQLServer.csv).
+
+## SQL Server protokollat
+Palvelimella on käytössä seuraavat protokollat:
+
+| Protocol Name | Status |
+| --- | --- |
+| Shared Memory | Enabled |
+| Named Pipes | Enabled |
+| TCP/IP | Enabled |
+
+Management Studio ja muut asiakasohjelmistot käyttävät seuraavia protokollia: 
+| Name | Order | Enabled |
+| --- | --- | --- | 
+| Shared Memory | 1 | Enabled |
+| TCP/IP | 2 | Enabled |
+| Named Pipes | 3 | Enabled |
+
