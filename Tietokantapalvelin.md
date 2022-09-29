@@ -19,3 +19,4 @@ Analysis Backup: C:\Program Files\Microsoft SQL Server\MSAS15.MSSQLSERVER\OLAP\B
 
 Asennuksen initiaalisaatiotiedosto: C:\Program Files\Microsoft SQL Server\150\Setup Bootstrap\Log\20220922_112529\ConfigurationFile.ini
 ```
+Täydellinen konfiguraatio löytyy [tästä](https://github.com/janlevea/Kyberturva2/blob/main/docs/SQLServerConfiguration.ini).
